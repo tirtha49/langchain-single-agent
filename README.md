@@ -22,7 +22,7 @@ A single-agent AI research assistant built using **LangChain, Groq, and Tavily S
 ## 📂 Project Structure
 
 ```text
-Single_Agent/
+langchain-single-agent/
 │
 ├── single_agent.ipynb    # Main Jupyter Notebook
 ├── requirements.txt      # Project dependencies
@@ -36,8 +36,8 @@ Single_Agent/
 ### 1. Clone the Repository
 
 ```bash
-git clone <your-repository-url>
-cd Agentic_AI
+git clone https://github.com/tirtha49/langchain-single-agent.git
+cd langchain-single-agent
 ```
 
 ### 2. Create and Activate Virtual Environment
